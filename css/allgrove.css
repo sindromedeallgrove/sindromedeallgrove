@@ -335,24 +335,21 @@ nav{view-transition-name:barra}.cab,.portada .decir{view-transition-name:franja}
 @media(max-width:860px){.cita .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.cita .col{position:static}.hoja{padding:22px 20px}}
 @media print{body:has(.cita) :is(.cab,footer,.urgent,#fc,.acc,#aviso){display:none!important}.cita .wrap{display:block}.hoja{border:0;box-shadow:none;padding:0}.cita{padding:0}.med{border:1px solid #a9b4cc;background:none}*{print-color-adjust:exact}}
 
-/* ---------- el día a día: el fondo cambia con la hora ---------- */
-.dia{padding:56px 0 0!important}.filtro{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;margin-bottom:34px}.filtro h2{margin:0}.filtro>div{display:flex;flex-wrap:wrap;gap:8px}
-.filtro button{min-height:46px;padding:8px 18px;border:2px solid var(--line);border-radius:4px;background:var(--papel);color:var(--tinta);font:700 1rem/1.3 var(--font);cursor:pointer}.filtro button[aria-pressed=true]{background:var(--c-azul);border-color:var(--blue-d)}
-.hora{padding:38px 0;color:#2b3557;--h:#2b3557;--c1:#7e2a58;--c2:#1f4f80}.hora .wrap{display:grid;grid-template-columns:190px minmax(0,1fr) minmax(0,1fr);gap:20px 48px}.hora h3{margin:0;color:var(--h);font-size:1rem}.hora h3 b{display:block;font-size:2rem;line-height:1.1;letter-spacing:-.02em;white-space:nowrap}.hora h3 span{font-weight:400}
-.hora p{margin:0}.hora .quien{font-weight:700;margin-bottom:4px}.cui .quien{color:var(--c1)}.jov .quien{color:var(--c2)}
-.n1{background:#39436b}.n2{background:#f8dfe6}.n3{background:#fdf0d2}.n4{background:#e6f3fb}.n5{background:#f4f9e9}.n6{background:#e3dcf3}.n7{background:#2d3558}
-.n1,.n7{color:#eef1fb;--h:#fff;--c1:#f9c3dc;--c2:#b5d9f7}
-[data-theme=dark] .hora{color:#eef1fb;--h:#fff;--c1:#f9c3dc;--c2:#b5d9f7}[data-theme=dark] .n1,[data-theme=dark] .n7{background:#141930}[data-theme=dark] .n2{background:#4a3148}[data-theme=dark] .n3{background:#4a4133}[data-theme=dark] .n4{background:#29436a}[data-theme=dark] .n5{background:#2b4a42}[data-theme=dark] .n6{background:#383058}
-.dia[data-v=cui] .jov,.dia[data-v=jov] .cui{display:none}.dia[data-v=cui] .hora .wrap,.dia[data-v=jov] .hora .wrap{grid-template-columns:190px minmax(0,1fr)}
+/* ---------- lo que sentimos ---------- */
+.voz{padding:84px 0 88px!important}.voz .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px 64px}.voz h2{margin:0;font-size:clamp(2.4rem,5vw,3.8rem);letter-spacing:-.02em;line-height:1}
+.voz .texto{max-width:35em;font-size:1.28rem;line-height:1.72}.voz p{margin:0 0 1.15em;max-width:none}.voz p:last-child{margin:0}.voz p:first-child{font-size:1.62em;line-height:1.28;font-weight:700;text-wrap:balance}
+.mama{background:#323c64;color:#eef1fb}.mama h2{color:#f9c3dc}.mama p:first-child{color:#fff}
+.hija{background:#fdf0d2;color:#2b3557}.hija h2{color:#7e2a58}[data-theme=dark] .hija{background:#4a4133;color:#f6f1e4}[data-theme=dark] .hija h2{color:#f9c3dc}
+.origen{padding:34px 0!important}.origen p{margin:0;color:var(--muted)}
 .cuidarte{background:var(--c-fucsia)}.cuidarte .dos{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:start}.cuidarte .lead{margin-bottom:.7em}
 .tiempos{display:flex;flex-wrap:wrap;gap:8px}.tiempos input{position:absolute;opacity:0;width:1px;height:1px}.tiempos label{min-height:46px;display:inline-flex;align-items:center;padding:8px 18px;background:var(--papel);border-radius:4px;font-weight:700;color:var(--tinta);cursor:pointer}.tiempos input:checked+label{background:var(--tinta);color:var(--papel)}.tiempos input:focus-visible+label{outline:3px solid #e0a019;outline-offset:3px}
 .tiempos ul{display:none;flex-basis:100%;list-style:none;padding:0;margin:18px 0 0;font-size:1.25rem;line-height:1.45}.tiempos li{padding:14px 0;border-top:1px solid var(--raya)}#t5:checked~.l5,#t30:checked~.l30,#tt:checked~.lt{display:block}
 .senal{background:var(--papel);padding:28px 30px}.senal>:last-child{margin:0}.senal a{font-weight:700}
 .apoyo{display:grid;grid-template-columns:1fr 1fr;gap:34px 56px;margin:52px 0 36px}.apoyo h3{margin:0 0 .3em}.apoyo p{margin:0}.cuidarte a{color:var(--tinta)}
 /* en el inicio */
-.dosdias{padding:70px 0}.dosdias h2{margin-bottom:.3em}.cielo{display:flex;height:16px;margin:0 0 34px}.cielo i{flex:1}.cielo i:first-child,.cielo i:last-child{flex:.7}
-@media(max-width:860px){.hora{padding:28px 0}.hora .wrap,.dia[data-v] .hora .wrap{grid-template-columns:minmax(0,1fr)!important;gap:16px}.hora h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}.cuidarte .dos,.apoyo{grid-template-columns:minmax(0,1fr);gap:30px}}
-/* fin el día a día */
+.dosdias{padding:76px 0}.dosdias h2{font-size:clamp(1.9rem,3.8vw,3rem);line-height:1.16;max-width:17em;margin-bottom:.5em}
+@media(max-width:860px){.voz{padding:52px 0 56px!important}.voz .wrap{grid-template-columns:minmax(0,1fr)}.voz .texto{font-size:1.18rem}.voz p:first-child{font-size:1.45em}.cuidarte .dos,.apoyo{grid-template-columns:minmax(0,1fr);gap:30px}}
+/* fin lo que sentimos */
 /* dibujo animado de la célula */
 #cell{width:100%;height:auto;display:block}
 #cell .rad,#cell .anti,#cell .prot,#cell .cort{transform-box:fill-box;transform-origin:center}

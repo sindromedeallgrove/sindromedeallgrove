@@ -41,12 +41,19 @@ qa('[data-letra]').forEach(b=>{const R=D.documentElement,pon=g=>{if(g)R.dataset.
 /* ---------- leer en voz alta, con la voz del propio aparato ---------- */
 const voz=q('[data-leer]'),S=window.speechSynthesis;
 if(voz&&S&&window.SpeechSynthesisUtterance){
- voz.hidden=false;let cola=[],turno=0,leyendo=false;
+ voz.hidden=false;
+ /* voz femenina y, en español, latina. Los navegadores no dicen si una voz es de mujer: se reconoce por su nombre */
+ const MUJER=/paulina|soledad|paloma|angelica|ang[eé]lica|isabela|francisca|ximena|jimena|sabina|salom[eé]|dalia|m[oó]nica|marisol|helena|laura|elvira|lupe|mia|pen[eé]lope|samantha|ava|allison|susan|zira|jenny|aria|google|female|mujer|femenin|-x-(esc|sfb|esf|tpf|iob|iog|sfg)/i,
+  HOMBRE=/juan|diego|jorge|carlos|ra[uú]l|pablo|gonzalo|tom[aá]s|\bmale|hombre|masculin|daniel|aaron|fred|alex|david|mark|-x-(esd|iol|iom|tpd)/i,RARA=/eddy|\bflo\b|grandma|grandpa|reed|rocko|sandy|shelley|abuel/i;
+ const elige=()=>{const ing=en(),pts=x=>{const g=x.lang.replace('_','-'),n=x.name+' '+(x.voiceURI||'');return (ing?/^en-US/i.test(g)?40:0:/^es-(CO)/i.test(g)?48:/^es-(MX|US|419)/i.test(g)?44:/^es-ES|^es$/i.test(g)?0:40)+(HOMBRE.test(n)?-30:MUJER.test(n)?20:0)+(RARA.test(n)?-35:0)+(/enhanced|premium|mejorada|natural/i.test(n)?5:0)};
+  return S.getVoices().filter(x=>x.lang.toLowerCase().startsWith(ing?'en':'es')).sort((a,b)=>pts(b)-pts(a))[0]};
+ S.getVoices();   // algunos celulares cargan la lista solo cuando se pide
+ let cola=[],turno=0,leyendo=false;
  const marca=e=>{qa('.leyendo').forEach(x=>x.classList.remove('leyendo'));if(e)e.classList.add('leyendo')};
  const rotulo=()=>{const a=leyendo?['Detener la lectura','Stop reading']:['Escuchar esta página','Listen to this page'],s=voz.querySelector('[data-en]');s.dataset.es=a[0];s.dataset.en=a[1];s.textContent=tx(a[0],a[1]);voz.setAttribute('aria-pressed',leyendo)};
  const para=()=>{turno++;leyendo=false;S.cancel();marca();rotulo()};
  const sigue=t=>{if(t!==turno)return;const e=cola.shift();if(!e)return para();const u=new SpeechSynthesisUtterance(e.innerText.replace(/\s+/g,' '));
-  const L=en()?'en':'es',v=S.getVoices().filter(x=>x.lang.toLowerCase().startsWith(L));u.lang=en()?'en-US':'es-CO';const m=v.find(x=>/CO|MX|US|419/.test(x.lang))||v[0];if(m){u.voice=m;u.lang=m.lang}
+  const m=elige();u.lang=en()?'en-US':'es-MX';if(m){u.voice=m;u.lang=m.lang}
   u.rate=.95;u.onend=()=>sigue(t);u.onerror=()=>{if(t===turno)para()};marca(e);const r=e.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)e.scrollIntoView({block:'center',behavior:quieto?'auto':'smooth'});S.speak(u)};
  voz.onclick=()=>{if(leyendo)return para();S.cancel();const sel='h1,h2,h3,p,li,dt,dd,summary,.flag>b,.flag>span';
   cola=qa('main '+sel.split(',').join(',main ')).filter(e=>e.offsetParent&&e.innerText.trim()&&!e.closest('.ayudas,.tabs,.pn,.saltos,svg,[aria-hidden=true]')&&!e.querySelector(sel));

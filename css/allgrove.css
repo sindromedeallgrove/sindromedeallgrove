@@ -315,7 +315,7 @@ nav{view-transition-name:barra}.cab,.portada .decir{view-transition-name:franja}
   .fija{top:62px;height:52vh;height:52svh;background:var(--suave);z-index:2}.recorrido .figure{height:95%;width:auto;max-width:none;margin:0}
   .recorrido h2{padding:34px 0 0}.recorrido .wrap{display:block}
   .paso,.recorrido h2+.paso{min-height:56vh;justify-content:flex-start;padding-top:34px}.fin{padding-bottom:50px}
-  .cab:has(.lado)>.wrap{display:block}.cab .lado{margin-top:24px}.cab .grande{margin-bottom:-34px;text-align:left;font-size:min(9.5rem,38vw)}
+  .cab:has(.lado)>.wrap{display:block}.cab .lado{margin-top:24px}.cab .grande{margin-bottom:-34px;text-align:left;font-size:min(8rem,31vw);white-space:nowrap}
   .uno{margin:24px 0 -34px}#porano{height:120px}
 }
 @media print{nav,.ayudas,.saltos,.pn,footer .fnav,#buscador,.fija{display:none!important}.paso{opacity:1;min-height:0!important}}

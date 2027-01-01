@@ -184,6 +184,7 @@ const ESP_RX=[[0,/hidrocortisona|hydrocortisone|fludrocort|mineralocort|glucocor
   $('#more').hidden=r.length<=limit;
  }
  ['q','ftema','ftipo','forden','fsel'].forEach(i=>$('#'+i).addEventListener('input',()=>{if((i==='ftema'||i==='ftipo')&&$('#'+i).value!=='')$('#fsel').value='0';limit=60;draw()}));
+ {const q0=new URLSearchParams(location.search).get('q');if(q0){$('#q').value=q0;draw()}}   // búsqueda que llega desde el inicio
  $('#clearf').addEventListener('click',()=>{$('#q').value='';$('#ftema').value='';$('#ftipo').value='';$('#fsel').value='1';limit=60;draw()});
  $('#more').onclick=()=>{limit+=80;draw()};
  opts();draw();redraw.push(()=>{opts();draw()});

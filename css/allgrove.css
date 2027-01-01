@@ -335,6 +335,14 @@ nav{view-transition-name:barra}.cab,.portada .decir{view-transition-name:franja}
 @media(max-width:860px){.cita .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.cita .col{position:static}.hoja{padding:22px 20px}}
 @media print{body:has(.cita) :is(.cab,footer,.urgent,#fc,.acc,#aviso){display:none!important}.cita .wrap{display:block}.hoja{border:0;box-shadow:none;padding:0}.cita{padding:0}.med{border:1px solid #a9b4cc;background:none}*{print-color-adjust:exact}}
 
+/* ---------- cuidarte a ti ---------- */
+.cuidarte{background:var(--c-fucsia);padding-top:10px!important}.cuidarte .dos{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:start}.cuidarte .lead{margin-bottom:.7em}.cuidarte .dos{margin-bottom:60px}
+.tiempos{display:flex;flex-wrap:wrap;gap:8px}.tiempos input{position:absolute;opacity:0;width:1px;height:1px}.tiempos label{min-height:46px;display:inline-flex;align-items:center;padding:8px 18px;background:var(--papel);border-radius:4px;font-weight:700;color:var(--tinta);cursor:pointer}.tiempos input:checked+label{background:var(--tinta);color:var(--papel)}.tiempos input:focus-visible+label{outline:3px solid #e0a019;outline-offset:3px}
+.tiempos ul{display:none;flex-basis:100%;list-style:none;padding:0;margin:18px 0 0;font-size:1.25rem;line-height:1.45}.tiempos li{padding:14px 0;border-top:1px solid var(--raya)}#t5:checked~.l5,#t30:checked~.l30,#tt:checked~.lt{display:block}
+.senal{background:var(--papel);padding:28px 30px}.senal>:last-child{margin:0}.senal h2{font-size:1.5rem}.senal a{font-weight:700}
+.apoyo{display:grid;grid-template-columns:1fr 1fr;gap:34px 56px;margin:0 0 56px}.apoyo h3{margin:0 0 .3em}.apoyo p{margin:0}.cuidarte a{color:var(--tinta)}
+@media(max-width:860px){.cuidarte .dos,.apoyo{grid-template-columns:minmax(0,1fr);gap:30px}}
+
 /* dibujo animado de la célula */
 #cell{width:100%;height:auto;display:block}
 #cell .rad,#cell .anti,#cell .prot,#cell .cort{transform-box:fill-box;transform-origin:center}

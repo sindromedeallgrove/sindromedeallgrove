@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 20 520 800">
+<defs><clipPath id="e"><path d="M196 538C226 486 290 462 340 474C378 484 398 510 410 540C380 576 330 592 284 586C246 580 216 562 196 538Z"/></clipPath><clipPath id="r"><circle cx="300" cy="530" r="170"/></clipPath></defs>
+<g fill="none" stroke="#5fa5de" stroke-width="5" stroke-linecap="round"><path d="M254 160C262 169 276 169 284 160M316 160C324 169 338 169 346 160"/></g>
+<path d="M334 178L370 372" stroke="#5fa5de" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="300" cy="530" r="174" fill="#fff"/><circle cx="300" cy="530" r="170" fill="#eaf2fa"/>
+<g clip-path="url(#r)"><path d="M130 360C168 420 176 480 160 560C150 610 150 660 170 710H100V360Z" fill="#c3d6ee"/>
+<path d="M190 446C236 404 320 392 404 440" fill="none" stroke="#8fabd0" stroke-width="15" stroke-linecap="round"/>
+<path d="M188 524C226 466 292 446 344 458C378 466 400 484 416 510" fill="none" stroke="#9db6d9" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M196 538C226 486 290 462 340 474C378 484 398 510 410 540C380 576 330 592 284 586C246 580 216 562 196 538Z" fill="#fff"/>
+<g clip-path="url(#e)"><circle cx="308" cy="526" r="50" fill="#8bb3e0"/><circle cx="308" cy="526" r="50" fill="none" stroke="#6a93c6" stroke-width="6"/><circle cx="308" cy="526" r="22" fill="#36436e"/><circle cx="324" cy="510" r="8" fill="#fff"/><path d="M190 530C226 480 290 458 340 470C378 480 398 506 414 540L410 512L340 450L230 470Z" fill="#a9c3e2" opacity=".5"/><circle cx="200" cy="540" r="17" fill="#e9b9c4"/></g>
+<path d="M196 538C226 486 290 462 340 474C378 484 398 510 410 540" fill="none" stroke="#52648f" stroke-width="7" stroke-linecap="round"/><path d="M410 540C380 576 330 592 284 586C246 580 216 562 196 538" fill="none" stroke="#8fabd0" stroke-width="4" stroke-linecap="round"/>
+<g fill="none" stroke="#5fa5de" stroke-width="5" stroke-linecap="round"><path d="M372 462L366 482M390 472L383 492M406 486L397 505"/><path stroke="#a9cdee" d="M200 524C186 520 180 530 178 544M204 554C192 562 182 558 178 550"/></g>
+<path d="M170 540C170 530 186 530 187 541C188 562 184 590 186 634C186 642 176 642 175 634C174 600 170 566 170 540Z" fill="#a9cdee"/>
+<path d="M352 444C350 426 368 416 384 424C400 420 418 434 420 450C434 458 436 478 424 488C412 496 402 486 396 478C380 478 356 466 352 444Z" fill="#5fa5de" stroke="#fff" stroke-width="3"/></svg>

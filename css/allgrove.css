@@ -266,7 +266,7 @@ nav{view-transition-name:barra}.cab,.portada .decir{view-transition-name:franja}
 .hallazgos b{display:block;line-height:1.35}.hallazgos span{font-size:.95rem}.hallazgos p{padding:16px 20px 0;margin:0}.hallazgos .est{background:var(--suave);border:0}
 .ayudas{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:20px}
 .ayudas button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:4px 0;border:0;background:none;color:var(--sobre);font:inherit;font-size:1rem;cursor:pointer}.ayudas span{text-decoration:underline;text-underline-offset:.2em}
-.ayudas button[hidden]{display:none}.ayudas svg{width:24px;height:24px}.ayudas b{font-size:1.5rem;line-height:1}.ayudas [aria-pressed=true]{font-weight:700}
+.ayudas button[hidden]{display:none}.ayudas svg{width:24px;height:24px}.ayudas b{font-size:1.5rem;line-height:1}.ayudas [aria-pressed=true]{font-weight:700}.ayudas .menos b{font-size:1.05rem}
 .leyendo{background:#fdf0c4;color:#2b3557!important;box-shadow:0 0 0 6px #fdf0c4}
 /* recorrido del inicio */
 .recorrido{padding:0;background:var(--suave)}

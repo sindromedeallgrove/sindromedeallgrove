@@ -335,21 +335,6 @@ nav{view-transition-name:barra}.cab,.portada .decir{view-transition-name:franja}
 @media(max-width:860px){.cita .wrap{grid-template-columns:minmax(0,1fr);gap:20px}.cita .col{position:static}.hoja{padding:22px 20px}}
 @media print{body:has(.cita) :is(.cab,footer,.urgent,#fc,.acc,#aviso){display:none!important}.cita .wrap{display:block}.hoja{border:0;box-shadow:none;padding:0}.cita{padding:0}.med{border:1px solid #a9b4cc;background:none}*{print-color-adjust:exact}}
 
-/* ---------- lo que sentimos ---------- */
-.voz{padding:84px 0 88px!important}.voz .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px 64px}.voz h2{margin:0;font-size:clamp(2.4rem,5vw,3.8rem);letter-spacing:-.02em;line-height:1}
-.voz .texto{max-width:35em;font-size:1.28rem;line-height:1.72}.voz p{margin:0 0 1.15em;max-width:none}.voz p:last-child{margin:0}.voz p:first-child{font-size:1.62em;line-height:1.28;font-weight:700;text-wrap:balance}
-.mama{background:#323c64;color:#eef1fb}.mama h2{color:#f9c3dc}.mama p:first-child{color:#fff}
-.hija{background:#fdf0d2;color:#2b3557}.hija h2{color:#7e2a58}[data-theme=dark] .hija{background:#4a4133;color:#f6f1e4}[data-theme=dark] .hija h2{color:#f9c3dc}
-.origen{padding:34px 0!important}.origen p{margin:0;color:var(--muted)}
-.cuidarte{background:var(--c-fucsia)}.cuidarte .dos{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:start}.cuidarte .lead{margin-bottom:.7em}
-.tiempos{display:flex;flex-wrap:wrap;gap:8px}.tiempos input{position:absolute;opacity:0;width:1px;height:1px}.tiempos label{min-height:46px;display:inline-flex;align-items:center;padding:8px 18px;background:var(--papel);border-radius:4px;font-weight:700;color:var(--tinta);cursor:pointer}.tiempos input:checked+label{background:var(--tinta);color:var(--papel)}.tiempos input:focus-visible+label{outline:3px solid #e0a019;outline-offset:3px}
-.tiempos ul{display:none;flex-basis:100%;list-style:none;padding:0;margin:18px 0 0;font-size:1.25rem;line-height:1.45}.tiempos li{padding:14px 0;border-top:1px solid var(--raya)}#t5:checked~.l5,#t30:checked~.l30,#tt:checked~.lt{display:block}
-.senal{background:var(--papel);padding:28px 30px}.senal>:last-child{margin:0}.senal a{font-weight:700}
-.apoyo{display:grid;grid-template-columns:1fr 1fr;gap:34px 56px;margin:52px 0 36px}.apoyo h3{margin:0 0 .3em}.apoyo p{margin:0}.cuidarte a{color:var(--tinta)}
-/* en el inicio */
-.dosdias{padding:76px 0}.dosdias h2{font-size:clamp(1.9rem,3.8vw,3rem);line-height:1.16;max-width:17em;margin-bottom:.5em}
-@media(max-width:860px){.voz{padding:52px 0 56px!important}.voz .wrap{grid-template-columns:minmax(0,1fr)}.voz .texto{font-size:1.18rem}.voz p:first-child{font-size:1.45em}.cuidarte .dos,.apoyo{grid-template-columns:minmax(0,1fr);gap:30px}}
-/* fin lo que sentimos */
 /* dibujo animado de la célula */
 #cell{width:100%;height:auto;display:block}
 #cell .rad,#cell .anti,#cell .prot,#cell .cort{transform-box:fill-box;transform-origin:center}

@@ -35,7 +35,7 @@ if(ver)addEventListener('load',()=>{const e=qa('main h2,main h3,main b,main dt,m
 const parte=new URLSearchParams(location.search).get('parte');if(parte&&typeof PARTS!=='undefined'&&PARTS[parte])addEventListener('load',()=>{showPart(parte);setTimeout(()=>q('#panel').scrollIntoView({block:'center',behavior:'instant'}),60)});
 
 /* ---------- tamaño de letra ---------- */
-qa('[data-letra]').forEach(b=>{const R=D.documentElement,s=b.querySelector('[data-en]'),rot=()=>{const g=R.dataset.letra==='grande',a=g?['Volver a letra normal','Back to normal text']:['Letra más grande','Larger text'];s.dataset.es=a[0];s.dataset.en=a[1];s.textContent=tx(a[0],a[1]);b.classList.toggle('menos',g)};
+qa('button[data-letra]').forEach(b=>{const R=D.documentElement,s=b.querySelector('[data-en]'),rot=()=>{const g=R.dataset.letra==='grande',a=g?['Volver a letra normal','Back to normal text']:['Letra más grande','Larger text'];s.dataset.es=a[0];s.dataset.en=a[1];s.textContent=tx(a[0],a[1]);b.classList.toggle('menos',g)};
  rot();b.onclick=()=>{const g=R.dataset.letra!=='grande';if(g)R.dataset.letra='grande';else delete R.dataset.letra;try{localStorage.setItem('letra',g?'grande':'normal')}catch(e){}rot()}});
 
 /* ---------- leer en voz alta, con la voz del propio aparato ---------- */
